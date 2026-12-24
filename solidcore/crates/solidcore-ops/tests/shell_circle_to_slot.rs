@@ -218,3 +218,10 @@ fn a_low_loft_from_a_circle_to_a_wide_slot_is_shelled() {
 fn a_loft_from_a_circle_to_a_slot_is_shelled_with_a_thick_wall() {
     builds_as_the_app_did(12.0, [5.0, 5.0], 10.0, 2.0, 1_229.024_548_3);
 }
+
+/// Refused after the others built again: a step taken past a touch by a few tolerances left a
+/// span too short for an edge.
+#[test]
+fn a_loft_from_a_circle_to_a_small_slot_is_shelled_with_a_thick_wall() {
+    builds_as_the_app_did(11.2, [3.46, 5.89], 10.1, 2.95, 1_594.417_656_9);
+}

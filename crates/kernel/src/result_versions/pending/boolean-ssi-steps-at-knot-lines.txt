@@ -1,0 +1,1 @@
+boolean: a trace's step past a touch or on to a C0 knot line leaves no span too short for an edge (#38881)
